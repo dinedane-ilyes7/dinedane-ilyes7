@@ -1,6 +1,6 @@
 # Ilyes Dinedane
 
-**Control systems and mechatronics engineer**
+**Control systems and mechatronics engineer focused on robotics and AI**
 M2 in Mechatronics, Machine Vision & AI at Université Paris-Saclay · MSc in Control Systems Engineering from IGEE, University of Boumerdes
 
 [Portfolio](https://dinedane-ilyes7.github.io/) · [LinkedIn](https://www.linkedin.com/in/ilyes-dinedane/)
