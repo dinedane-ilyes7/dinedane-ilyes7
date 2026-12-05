@@ -5,17 +5,17 @@ M2 in Mechatronics, Machine Vision & AI at Université Paris-Saclay · MSc in Co
 
 [Portfolio](https://dinedane-ilyes7.github.io/) · [LinkedIn](https://www.linkedin.com/in/ilyes-dinedane/)
 
-I work on robot kinematics, feedback control and embedded prototypes. My projects include a simulated Delta sorting cell, a 12-joint quadruped in development and an experimental helicopter test bench.
+I develop robot models, design feedback controllers and integrate embedded hardware. My project work covers parallel kinematics, locomotion, experimental system identification and camera-based detection.
 
 ## Selected projects
 
-| Project | Engineering work |
-| --- | --- |
-| [Delta Robot — Pick and Place](https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place) | Parametric CAD, forward and inverse kinematics, and a MuJoCo model of a conveyor sorting cell. Embedded control integration is in development. |
-| [Quadruped Robot](https://github.com/dinedane-ilyes7/ROS2-Quadruped-Robot) | ROS 2 robot description, Gazebo integration, joint control and hardware servo calibration for a 12-joint platform. |
-| [3-DOF Helicopter Control](https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control) | Experimental system identification, PID and LQR/LQI design, and STM32 motor control. The repository includes a hardware demonstration. |
-| [PID–FOPID DC Motor Control](https://github.com/dinedane-ilyes7/FOPID-PLC-DC-Motor-Control) | Classical and fractional-order PID design for motor speed regulation, with particle swarm optimization in MATLAB and Siemens PLC Structured Control Language. |
-| [Robotic Car — Object Detection](https://github.com/dinedane-ilyes7/Robotic-Car-Object-Detection) | ESP32 Bluetooth motion control and camera-based object detection with Python, OpenCV and MobileNet. |
+| Project | Contribution | Evidence |
+| --- | --- | --- |
+| [Delta Robot — Pick and Place](https://github.com/dinedane-ilyes7/Delta-Robot-Pick-and-Place) | Parametric CAD and forward and inverse kinematics for a conveyor sorting cell. | CAD renders and MuJoCo simulation |
+| [Quadruped Robot](https://github.com/dinedane-ilyes7/ROS2-Quadruped-Robot) | ROS 2 robot description, Gazebo integration and servo calibration for a 12-joint platform. | Simulation and hardware integration in progress |
+| [3-DOF Helicopter Control](https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control) | Experimental system identification, PID and LQR/LQI design, and STM32 motor control. | [Hardware demonstration](https://github.com/dinedane-ilyes7/3DOF-Helicopter-Control/blob/main/media/helicopter_demo.mp4) |
+| [PID–FOPID DC Motor Control](https://github.com/dinedane-ilyes7/FOPID-PLC-DC-Motor-Control) | Classical and fractional-order PID design for motor speed regulation, with particle swarm optimization in MATLAB and Siemens PLC Structured Control Language. | MATLAB and PLC source |
+| [Robotic Car — Object Detection](https://github.com/dinedane-ilyes7/Robotic-Car-Object-Detection) | ESP32 Bluetooth motion control and camera-based object detection with Python, OpenCV and MobileNet. | Prototype photo and source code |
 
 ## Technical toolkit
 
