@@ -5,7 +5,7 @@ M2 in Mechatronics, Machine Vision & AI at Université Paris-Saclay · MSc in Co
 
 [Portfolio](https://dinedane-ilyes7.github.io/) · [LinkedIn](https://www.linkedin.com/in/ilyes-dinedane/)
 
-I develop robot models, design feedback controllers and integrate embedded hardware. My project work covers parallel kinematics, locomotion, experimental system identification and camera-based detection.
+I model robotic mechanisms, design feedback controllers, and integrate embedded hardware and machine vision. My projects include Delta Robot pick and place, ROS 2 simulation for a quadruped, experimental identification and control of a 3-DOF helicopter, PID and fractional-order PID design for DC motor speed regulation, and camera-based object detection on a robotic car.
 
 <p align="center">
   <img src="./assets/control-response.svg" alt="" width="720" />
