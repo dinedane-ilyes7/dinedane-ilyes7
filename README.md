@@ -7,6 +7,10 @@ M2 in Mechatronics, Machine Vision & AI at Université Paris-Saclay · MSc in Co
 
 I develop robot models, design feedback controllers and integrate embedded hardware. My project work covers parallel kinematics, locomotion, experimental system identification and camera-based detection.
 
+<p align="center">
+  <img src="./assets/control-response.svg" alt="" width="720" />
+</p>
+
 ## Selected projects
 
 | Project | Contribution | Evidence |
